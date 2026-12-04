@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ATM Project C++
 
 Project simulasi ATM berbasis C++ untuk latihan algoritma dan pemrograman.
@@ -54,3 +55,6 @@ Jangan mengompilasi semua file `.cpp` sekaligus karena file modul sudah digabung
 
 ## Catatan pembelajaran
 Program ini sengaja menggunakan array, fungsi, percabangan, perulangan, dan file TXT agar alurnya mudah dipelajari. Nama nasabah pada versi ini dimasukkan tanpa spasi. Data PIN disimpan sebagai teks biasa sehingga program ini hanya simulasi pembelajaran, bukan sistem perbankan sungguhan.
+=======
+# FINALPROJECT_SEMESTER1
+>>>>>>> 6ed31e7ed07e24d8467fcaeb237078e32a8ab4f3
